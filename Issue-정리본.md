@@ -15,4 +15,4 @@
 5. heroku 배포 명령어
 - "copyAll": "shx XCOPY src\\static\\_ build\\static\\_ /e /h /k /y && shx XCOPY src\\views\\_ build\\views\\_ /e /h /k /y",
 6. 외부망에서 로컬호스트 접근
-- ngrok vs localtunnel[https://kibua20.tistory.com/151]
+- ngrok vs localtunnel [https://kibua20.tistory.com/151]
